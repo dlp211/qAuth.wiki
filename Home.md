@@ -1,4 +1,6 @@
-Welcome to the qAuth wiki!
+# qAuth wiki
 
-/register: {"email":"", "password":"", "deviceId":""}
+## Endpoint : JSON Packet
+/register: {"email":"", "password":"", "deviceId":""}  
+
 /register/bluetooth: {"email":"", "password":"", "bluetoothId":""}
