@@ -5,7 +5,11 @@
 ### Register
 Registers a new user  
 
-    /register: {"email":"", "password":"", "deviceId":"", "publicKey_n":"09", "publicKey_e":09}  
+    /register: {"email":"",
+                "password":"",
+                "deviceId":"",
+                "publicKey_n":"09",
+                "publicKey_e":09}  
 Registers a new device  
 
     /register/device: {"email":"", "password":"", "deviceId":""}  
