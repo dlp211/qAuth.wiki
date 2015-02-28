@@ -9,20 +9,21 @@ Registers a new user
 Registers a new device  
 
     /register/device: {"email":"", "password":"", "deviceId":""}  
-
 Registers a new trusted bluetooth device  
+
     /register/bluetooth: {"email":"", "password":"", "bluetoothId":""}
 
 ### Provider
 Registers a provider (This point is for debugging only)  
+
     /provider:
-
 Returns a list of available providers  
+
     /provider/available:
-
 Connects a user with a provider to provide 2FA  
-    /provider/activate:
 
+    /provider/activate:
 Disconnects 2FA  
+
     /provider/deactivate:  
 
