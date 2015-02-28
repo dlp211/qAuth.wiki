@@ -20,7 +20,7 @@ Registers a provider (This point is for debugging only)
 
 Returns a list of available providers  
 
-    /provider/available:
+    /provider/available: {"packages":["",...,""]}
 Connects a user with a provider to provide 2FA  
 
     /provider/activate:
