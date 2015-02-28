@@ -16,7 +16,8 @@ Registers a new trusted bluetooth device
 ### Provider
 Registers a provider (This point is for debugging only)  
 
-    /provider:
+    /provider:  {"provider":"", "key":"", "package":"", "callback":""}
+
 Returns a list of available providers  
 
     /provider/available:
