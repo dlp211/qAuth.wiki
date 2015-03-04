@@ -7,15 +7,17 @@ Registers a new user
 
     /register: {"email":"",
                 "password":"",
-                "deviceId":"",
-                "publicKey_n":"09",
-                "publicKey_e":09}  
+                "deviceId":""}  
 Registers a new device  
 
     /register/device: {"email":"", "password":"", "deviceId":""}  
 Registers a new trusted bluetooth device  
 
-    /register/bluetooth: {"email":"", "password":"", "bluetoothId":""}
+    /register/bluetooth: {"email":"",
+                          "password":"",
+                          "bluetoothId":"",
+                          "publicKey_n":"09",
+                          "publicKey_e":09}
 
 ### Provider
 Registers a provider (This point is for debugging only)  
