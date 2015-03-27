@@ -7,7 +7,8 @@ Registers a new user
 
     /register: {"email":"",
                 "password":"",
-                "deviceId":""}  
+                "deviceId":"",
+                "gcmid":""}  
 Registers a new device  
 
     /register/device: {"email":"", "password":"", "deviceId":""}  
